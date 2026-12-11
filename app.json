@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Tarbee",
+    "slug": "tarbee",
+    "scheme": "tarbee",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/images/icon.png",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FEF3D7"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tarbee.app"
+    },
+    "android": {
+      "package": "com.tarbee.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FEF3D7"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b0276636-dfd0-4212-960c-4979485cab74"
+      }
+    }
+  }
+}
