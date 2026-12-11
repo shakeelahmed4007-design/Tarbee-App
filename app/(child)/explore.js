@@ -26,11 +26,15 @@ function ExploreTile({ item, picked, onPress }) {
       onPress={onPress}
       haptic
       accessibilityLabel={`${item.title}, ${item.minutes} minutes${picked ? ', safe pick' : ''}`}
-      className="mr-4"
-      style={{ width: 124 }}
+      className="mr-3"
+      style={{ width: 108 }}
     >
-      <Hexagon size={112} fill={item.fill}>
-        <Ionicons name={item.icon} size={42} color={item.iconColor} />
+      <Hexagon size={96} fill={item.fill}>
+        <Ionicons
+          name={item.icon.endsWith('-outline') ? item.icon : `${item.icon}-outline`}
+          size={34}
+          color={item.iconColor}
+        />
         {picked ? (
           <View className="absolute right-3 top-6">
             <Ionicons name="checkmark-circle" size={22} color={colors.success.text} />

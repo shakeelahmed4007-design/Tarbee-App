@@ -78,6 +78,10 @@ export const useAppStore = create(
       name: 'tarbee-store-v1',
       storage: createJSONStorage(() => AsyncStorage),
       version: 1,
+      partialize: (state) => {
+        const { signedIn, role, ...rest } = state;
+        return rest;
+      },
     }
   )
 );
